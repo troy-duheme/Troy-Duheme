@@ -89,6 +89,26 @@ A practical REST API testing project using Postman and JavaScript to validate HT
 
 ---
 
+### 🗄️ 4. SQL QA Data Validation
+
+**SQL | SQLite | Database Testing | Data Integrity**
+
+[View Project Repository](https://github.com/troy-duheme/sql-qa-data-validation)
+
+A practical database testing project using SQLite and the Chinook sample database to validate customer records, invoice calculations, and relational data integrity.
+
+**Project Highlights**
+- 10 SQL validation scenarios completed successfully
+- Data retrieval, filtering, sorting, and aggregation
+- INNER JOIN and LEFT JOIN queries to validate table relationships
+- Duplicate email and missing information checks
+- Invoice total verification using line-item calculations
+- Referential integrity testing to identify orphaned records
+
+**Demonstrated Skills:** SQL, Database Testing, Data Validation, JOINs, Aggregation, Data Integrity
+
+---
+
 ## 🎯 Professional Focus
 
 I'm interested in opportunities involving:
