@@ -1,6 +1,6 @@
 # Hi, I'm Troy 👋
 
-### Quality Assurance Analyst | Functional Testing | Test Automation
+### Quality Assurance Analyst
 
 I'm a QA professional based in Montréal, Canada, with over four years of experience in software quality assurance, functional analysis, defect investigation, and collaboration with development and product teams.
 
