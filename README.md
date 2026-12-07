@@ -2,7 +2,7 @@
 
 ### Quality Assurance Analyst
 
-I'm a QA professional based in Montréal, Canada, with over four years of experience in software quality assurance, functional analysis, defect investigation, and collaboration with development and product teams.
+I'm a QA professional based in Montréal, Canada, with over eight years of experience in software quality assurance, functional analysis, defect investigation, and collaboration with development and product teams.
 
 My professional background includes manual and regression testing, production issue investigation, requirements analysis, root cause analysis, and quality validation across web applications.
 
